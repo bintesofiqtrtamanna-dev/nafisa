@@ -1,0 +1,6 @@
+{
+  "name": "নাফিসা সিলেক্ট — Affiliate Storefront",
+  "description": "Amazon, JVZoo, AdCombo এবং WarriorPlus-এর বাছাইকৃত এফিলিয়েট প্রোডাক্ট ও ডিজিটাল টুলসের ই-কমার্স স্টোর এবং Gmail-লকড অ্যাডমিন প্যানেল।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
